@@ -1,0 +1,330 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Media Pembelajaran Eksponen</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;font-family:Arial,sans-serif;
+ background:#f1f5f9;color:#172554;
+}
+header{
+ background:linear-gradient(120deg,#102a56,#2563eb);
+ color:white;padding:28px 20px;text-align:center;
+}
+header h1{margin:0;font-size:30px}
+nav{
+ display:flex;flex-wrap:wrap;justify-content:center;
+ background:#fff;padding:12px;gap:8px;
+ position:sticky;top:0;z-index:5;
+ box-shadow:0 2px 8px #0001;
+}
+nav button{
+ border:0;background:#e0eaff;color:#1e40af;
+ padding:11px 15px;border-radius:8px;cursor:pointer;
+ font-weight:bold;
+}
+nav button:hover,nav button.active{
+ background:#2563eb;color:white;
+}
+main{max-width:1000px;margin:25px auto;padding:15px}
+.section{
+ display:none;background:white;padding:25px;
+ border-radius:15px;margin-bottom:20px;
+ box-shadow:0 4px 15px #0001;
+}
+.section.active{display:block}
+h2{color:#1d4ed8}
+h3{color:#1e40af}
+.card{
+ background:#eff6ff;padding:18px;border-radius:12px;
+ margin:14px 0;border-left:5px solid #2563eb;
+}
+.formula{
+ background:#dbeafe;padding:18px;text-align:center;
+ font-size:25px;font-weight:bold;border-radius:10px;
+ margin:15px 0;color:#1e40af;
+}
+button.action{
+ background:#2563eb;color:white;border:0;
+ padding:11px 18px;border-radius:8px;
+ cursor:pointer;margin:5px;
+}
+button.action:hover{background:#1e40af}
+input{
+ padding:10px;border:1px solid #94a3b8;
+ border-radius:7px;width:100%;max-width:220px;
+}
+.option{
+ display:block;background:#f1f5f9;padding:12px;
+ margin:8px 0;border-radius:8px;cursor:pointer;
+}
+.option:hover{background:#dbeafe}
+#feedback{
+ padding:12px;margin-top:12px;border-radius:8px;
+}
+footer{text-align:center;padding:20px;color:#64748b}
+@media(max-width:600px){
+ header h1{font-size:23px}
+ .section{padding:17px}
+ nav button{font-size:12px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>🚀 EKSPLORASI DUNIA EKSPONEN</h1>
+<p>Media Pembelajaran Matematika SMA Kelas X</p>
+<p>Belajar • Bereksplorasi • Berpikir Kritis</p>
+</header>
+
+<nav>
+<button class="active" onclick="showPage('beranda',this)">Beranda</button>
+<button onclick="showPage('materi',this)">Materi</button>
+<button onclick="showPage('sifat',this)">Sifat Eksponen</button>
+<button onclick="showPage('eksplorasi',this)">Eksplorasi</button>
+<button onclick="showPage('contoh',this)">Contoh Soal</button>
+<button onclick="showPage('kuis',this)">Kuis</button>
+</nav>
+
+<main>
+
+<section id="beranda" class="section active">
+<h2>Selamat Datang!</h2>
+<p>Selamat datang dalam pembelajaran interaktif materi eksponen.</p>
+<div class="card">
+<h3>Apa yang akan dipelajari?</h3>
+<ul>
+<li>Konsep bilangan berpangkat.</li>
+<li>Sifat-sifat eksponen.</li>
+<li>Operasi hitung bilangan berpangkat.</li>
+<li>Penyelesaian masalah kontekstual.</li>
+</ul>
+</div>
+<div class="formula">aⁿ = a × a × a × ... × a</div>
+<p>Eksponen merupakan cara singkat untuk menyatakan perkalian berulang dari bilangan yang sama.</p>
+<button class="action" onclick="showPage('materi')">Mulai Belajar →</button>
+</section>
+
+<section id="materi" class="section">
+<h2>1. Pengertian Eksponen</h2>
+<p>Eksponen adalah bentuk perkalian berulang suatu bilangan dengan dirinya sendiri.</p>
+<div class="formula">aⁿ</div>
+<ul>
+<li><b>a</b> disebut basis atau bilangan pokok.</li>
+<li><b>n</b> disebut pangkat atau eksponen.</li>
+</ul>
+<div class="card">
+<h3>Contoh:</h3>
+<p>2³ = 2 × 2 × 2 = 8</p>
+<p>3⁴ = 3 × 3 × 3 × 3 = 81</p>
+<p>5² = 5 × 5 = 25</p>
+</div>
+<h3>Macam-macam Eksponen</h3>
+<div class="card">
+<b>Eksponen positif</b>
+<p>2³ = 8</p>
+</div>
+<div class="card">
+<b>Eksponen nol</b>
+<p>a⁰ = 1, dengan a ≠ 0</p>
+</div>
+<div class="card">
+<b>Eksponen negatif</b>
+<p>a⁻ⁿ = 1/aⁿ, dengan a ≠ 0</p>
+<p>Contoh: 2⁻³ = 1/8</p>
+</div>
+<div class="card">
+<b>Eksponen pecahan</b>
+<p>a^(1/n) = akar pangkat n dari a.</p>
+<p>Contoh: 16^(1/2) = √16 = 4</p>
+</div>
+</section>
+
+<section id="sifat" class="section">
+<h2>2. Sifat-Sifat Eksponen</h2>
+<div class="card">
+<h3>Sifat 1: Perkalian dengan basis sama</h3>
+<div class="formula">aᵐ × aⁿ = aᵐ⁺ⁿ</div>
+<p>Contoh: 2³ × 2² = 2⁵ = 32</p>
+</div>
+<div class="card">
+<h3>Sifat 2: Pembagian dengan basis sama</h3>
+<div class="formula">aᵐ : aⁿ = aᵐ⁻ⁿ</div>
+<p>Contoh: 3⁵ : 3² = 3³ = 27</p>
+</div>
+<div class="card">
+<h3>Sifat 3: Pangkat dipangkatkan</h3>
+<div class="formula">(aᵐ)ⁿ = aᵐˣⁿ</div>
+<p>Contoh: (2²)³ = 2⁶ = 64</p>
+</div>
+<div class="card">
+<h3>Sifat 4: Pangkat pada perkalian</h3>
+<div class="formula">(a × b)ⁿ = aⁿ × bⁿ</div>
+<p>Contoh: (2 × 3)² = 2² × 3² = 36</p>
+</div>
+<div class="card">
+<h3>Sifat 5: Pangkat nol</h3>
+<div class="formula">a⁰ = 1</div>
+<p>Contoh: 7⁰ = 1</p>
+</div>
+<div class="card">
+<h3>Sifat 6: Pangkat negatif</h3>
+<div class="formula">a⁻ⁿ = 1/aⁿ</div>
+<p>Contoh: 2⁻² = 1/4</p>
+</div>
+</section>
+
+<section id="eksplorasi" class="section">
+<h2>3. Laboratorium Eksponen</h2>
+<p>Ubah nilai basis dan pangkat berikut untuk melihat hasilnya!</p>
+<div class="card">
+<label>Masukkan Basis (a)</label><br>
+<input type="number" id="basis" value="2">
+<br><br>
+<label>Masukkan Pangkat (n)</label><br>
+<input type="number" id="pangkat" value="3">
+<br><br>
+<button class="action" onclick="hitung()">Hitung Sekarang</button>
+<div class="formula" id="hasil">2³ = 8</div>
+<p id="penjabaran"></p>
+</div>
+</section>
+
+<section id="contoh" class="section">
+<h2>4. Contoh Soal dan Pembahasan</h2>
+<div class="card">
+<h3>Soal 1</h3>
+<p>Sederhanakan 2³ × 2⁴!</p>
+<p><b>Penyelesaian:</b></p>
+<p>Gunakan sifat perkalian dengan basis sama.</p>
+<p>2³ × 2⁴ = 2³⁺⁴</p>
+<p>= 2⁷</p>
+<p>= 128</p>
+</div>
+<div class="card">
+<h3>Soal 2</h3>
+<p>Tentukan hasil dari (3²)³!</p>
+<p><b>Penyelesaian:</b></p>
+<p>(3²)³ = 3²ˣ³</p>
+<p>= 3⁶ = 729</p>
+</div>
+<div class="card">
+<h3>Soal 3 (HOTS)</h3>
+<p>Sebuah bakteri membelah diri menjadi dua setiap 1 jam. Jika mula-mula terdapat 5 bakteri, berapa jumlah bakteri setelah 6 jam?</p>
+<p><b>Penyelesaian:</b></p>
+<p>Jumlah = 5 × 2⁶</p>
+<p>= 5 × 64</p>
+<p>= 320 bakteri.</p>
+</div>
+</section>
+
+<section id="kuis" class="section">
+<h2>5. Kuis Interaktif</h2>
+<p>Jawablah pertanyaan berikut dengan tepat!</p>
+<div id="quizBox"></div>
+<div id="feedback"></div>
+<button class="action" onclick="cekJawaban()">Periksa Jawaban</button>
+<button class="action" onclick="nextSoal()">Soal Berikutnya →</button>
+</section>
+
+</main>
+
+<footer>
+<p>Media Pembelajaran Matematika SMA | Materi Eksponen</p>
+<p>Belajar dengan semangat dan berpikir kritis!</p>
+</footer>
+
+<script>
+function showPage(id,btn){
+ document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+ document.getElementById(id).classList.add('active');
+ document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));
+ if(btn) btn.classList.add('active');
+ else document.querySelectorAll('nav button').forEach(b=>{
+  if(b.getAttribute('onclick').includes(id))b.classList.add('active');
+ });
+}
+
+function hitung(){
+ let a=Number(document.getElementById('basis').value);
+ let n=Number(document.getElementById('pangkat').value);
+ if(!Number.isFinite(a)||!Number.isFinite(n)||n< -20||n>20||a===0&&n<0){
+  document.getElementById('hasil').innerText='Masukkan nilai yang valid!';
+  document.getElementById('penjabaran').innerText='';
+  return;
+ }
+ let hasil=Math.pow(a,n);
+ document.getElementById('hasil').innerText=
+ a+'^'+n+' = '+hasil;
+ document.getElementById('penjabaran').innerText=
+ n>0 ? Array(n).fill(a).join(' × ')+' = '+hasil :
+ n===0 ? 'Setiap bilangan bukan nol berpangkat nol bernilai 1.' :
+ 'Pangkat negatif berarti kebalikan: 1/'+a+'^'+(-n);
+}
+
+const soal=[
+ {q:'Hasil dari 2³ adalah ...',o:['6','8','9','12','16'],a:1,p:'2³ = 2 × 2 × 2 = 8.'},
+ {q:'Hasil dari 3² × 3³ adalah ...',o:['3⁵','3⁶','3¹','3⁹','3⁴'],a:0,p:'Basis sama dikalikan, pangkat dijumlahkan: 3⁵.'},
+ {q:'Nilai dari 5⁰ adalah ...',o:['0','5','1','25','10'],a:2,p:'Setiap bilangan bukan nol berpangkat nol bernilai 1.'},
+ {q:'Bentuk sederhana dari 2⁵ : 2² adalah ...',o:['2⁷','2³','2¹⁰','2²','2⁵'],a:1,p:'Pembagian basis sama berarti pangkat dikurangkan: 2³.'},
+ {q:'Nilai dari (2³)² adalah ...',o:['16','32','64','128','256'],a:2,p:'Pangkat dipangkatkan: 2^(3×2) = 2⁶ = 64.'},
+ {q:'Nilai dari 2⁻² adalah ...',o:['-4','4','1/2','1/4','-1/4'],a:3,p:'2⁻² = 1/2² = 1/4.'},
+ {q:'Nilai dari 16^(1/2) adalah ...',o:['2','4','8','16','32'],a:1,p:'16^(1/2) = √16 = 4.'},
+ {q:'Hasil dari 3⁴ : 3² adalah ...',o:['3','9','27','81','243'],a:1,p:'3^(4-2) = 3² = 9.'},
+ {q:'Hasil dari (2 × 3)² adalah ...',o:['12','18','24','36','64'],a:3,p:'6² = 36.'},
+ {q:'Jika 2ˣ = 32, nilai x adalah ...',o:['3','4','5','6','7'],a:2,p:'32 = 2⁵, sehingga x = 5.'},
+ {q:'Bentuk sederhana dari 4³ × 2² adalah ...',o:['2⁶','2⁷','2⁸','2⁹','2¹⁰'],a:3,p:'4³ = 2⁶, kemudian 2⁶ × 2² = 2⁸. Perhatikan: jawaban yang benar adalah 2⁸ (opsi C).'},
+ {q:'Jika 3ˣ = 81, maka x adalah ...',o:['2','3','4','5','6'],a:2,p:'81 = 3⁴, maka x = 4.'},
+ {q:'Bakteri berjumlah 10 dan membelah dua setiap jam. Jumlah setelah 4 jam adalah ...',o:['40','80','120','160','200'],a:3,p:'10 × 2⁴ = 10 × 16 = 160.'},
+ {q:'Jika 2ˣ × 2³ = 2⁸, nilai x adalah ...',o:['3','4','5','6','7'],a:2,p:'x + 3 = 8, maka x = 5.'},
+ {q:'Sebuah populasi meningkat 3 kali lipat setiap periode. Jika awalnya 4, setelah 3 periode jumlahnya ...',o:['36','72','108','144','324'],a:3,p:'4 × 3³ = 4 × 27 = 108. Jawaban seharusnya 108 (opsi C).'}
+];
+
+let index=0,score=0,answered=false;
+function tampilSoal(){
+ let s=soal[index];
+ document.getElementById('quizBox').innerHTML=
+ '<h3>Soal '+(index+1)+' dari '+soal.length+'</h3><p>'+s.q+'</p>'+
+ s.o.map((o,i)=>'<label class="option"><input type="radio" name="jawaban" value="'+i+'" style="width:auto"> '+String.fromCharCode(65+i)+'. '+o+'</label>').join('');
+ document.getElementById('feedback').innerHTML='';
+ answered=false;
+}
+function cekJawaban(){
+ if(answered)return;
+ let pilih=document.querySelector('input[name="jawaban"]:checked');
+ if(!pilih){alert('Silakan pilih jawaban terlebih dahulu!');return;}
+ let benar=soal[index].a;
+ if(Number(pilih.value)===benar){
+  score++;
+  document.getElementById('feedback').innerHTML='<b>Benar!</b> '+soal[index].p;
+  document.getElementById('feedback').style.background='#dcfce7';
+ }else{
+  document.getElementById('feedback').innerHTML='<b>Belum tepat.</b> Jawaban: '+String.fromCharCode(65+benar)+'. '+soal[index].o[benar]+'<br>'+soal[index].p;
+  document.getElementById('feedback').style.background='#fee2e2';
+ }
+ answered=true;
+}
+function nextSoal(){
+ if(!answered){alert('Periksa jawaban terlebih dahulu!');return;}
+ if(index<soal.length-1){
+  index++;tampilSoal();
+ }else{
+  let nilai=Math.round(score/soal.length*100);
+  document.getElementById('quizBox').innerHTML=
+  '<h2>Kuis Selesai!</h2><div class="formula">Nilai: '+nilai+'</div>'+
+  '<p>Jawaban benar: '+score+' dari '+soal.length+'</p>'+
+  '<p>'+(nilai>=80?'Hebat! Pemahaman eksponenmu sangat baik.':'Tetap semangat! Pelajari kembali sifat-sifat eksponen.')+'</p>'+
+  '<button class="action" onclick="ulang()">Ulangi Kuis</button>';
+  document.getElementById('feedback').innerHTML='';
+ }
+}
+function ulang(){index=0;score=0;tampilSoal();}
+tampilSoal();
+</script>
+</body>
+</html>
